@@ -1,7 +1,7 @@
 package glog
-// PoolLogger PoolLogger is logger for the Pool.
+// Logger Logger is logger for the Pool.
 // Supply an implementation which satisfies this interface
-type PoolLogger interface {
+type Logger interface {
 	// Debug prints debug message with supplied args
 	Debug(msg string, args ...any)
 	// Info prints info message with supplied args
